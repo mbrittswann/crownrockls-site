@@ -9,7 +9,7 @@ These images appear on the Crown Rock site. All are public domain or CC0, so no 
 - Source: https://commons.wikimedia.org/wiki/File:Oil_andrewsTX.JPG
 - Author: Zorin09
 - License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
-- Note: Britt asked that photo credits be removed from the public site. This image is the only one on the site that, under its license, would ordinarily require attribution. The services photos below do not.
+- Note: A short credit line appears in the site footer, as required by CC BY 3.0. The services photos below are public domain or CC0 and are not credited on the page.
 
 ## Services: Leasing
 
